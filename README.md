@@ -74,9 +74,8 @@ Requires `risklens_xgb_model.joblib`, `risklens_feature_columns.joblib`, and `ri
 
 ```
 risklens/
-├── notebooks/
-│   ├── 01_eda_baseline.ipynb          # cleaning, EDA, feature engineering, LR/RF baselines
-│   └── 02_xgboost_shap.ipynb          # XGBoost, imbalance handling, threshold optimization, SHAP
+├── notebook/       
+│   └── RiskLens.ipynb          
 ├── app.py                             # Streamlit deployment
 ├── requirements.txt
 ├── risklens_xgb_model.joblib
