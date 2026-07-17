@@ -93,6 +93,3 @@ Python · pandas · scikit-learn · XGBoost · imbalanced-learn (SMOTE) · SHAP 
 - Calibrate probabilities (Platt scaling / isotonic regression) before using them in the cost model
 - Fairness audit across protected attributes (age, home ownership) to check for disparate impact
 - Monitoring for feature/label drift if this were retrained on live data
-
----
-Built by Leen Awad Hussein
